@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 About Me | Farahnaz Qasimi
 
-<!--
-**Farah66/Farah66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Currently pursuing a Master’s degree in **Automotive Software Engineering** at **TU Chemnitz, Germany**  
 
-Here are some ideas to get you started:
+💻 Passionate about **Software Development, Full-Stack Web Applications, Databases, and AI**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Currently working on projects involving:
+- Semantic Web Technologies  
+- Image & Metadata Management Systems  
+- Full-Stack React / Node.js Applications  
+- PostgreSQL & Database Design  
+- Citation Systems using Dublin Core Metadata  
+
+🤝 Open to collaboration on:
+- Web Development Projects  
+- Software Engineering Research  
+- AI & Machine Learning Applications  
+- Database Systems  
+
+---
+
+## ⚡ Technologies & Tools
+
+### 💻 Programming Languages
+JavaScript • TypeScript • Python • C • C++ • Java
+
+### 🚀 Frameworks & Libraries
+React.js • Vite • Node.js • Express.js • FastAPI • Tailwind CSS • Bootstrap
+
+### 🌐 Web Technologies
+HTML5 • CSS3 • REST APIs • JSON • Authentication Systems
+
+### 🤖 Artificial Intelligence
+Machine Learning • Deep Learning • Image Processing
+
+### 🗄️ Databases
+PostgreSQL • MySQL • SQLite • MongoDB • Oracle SQL
+
+### 🔗 Graph & Semantic Technologies
+GraphDB • Neo4j • SPARQL • RDF • SHACL
+
+### 🛠️ Tools & Platforms
+Git • GitHub • Jira • Postman • Docker • Overleaf • Notion
+
+---
+
+## 📌 Current Focus
+
+🌱 Building scalable web applications  
+📚 Researching software requirements & developer productivity  
+⚙️ Exploring intelligent systems and semantic data integration  
+
+---
+
+## 📫 Connect With Me
+
+[https://www.linkedin.com/in/farahnaz-qasimi) • [GitHub](https://github.com/Farah66)

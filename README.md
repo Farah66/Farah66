@@ -22,7 +22,7 @@
 ## ⚡ Technologies & Tools
 
 ### 💻 Programming Languages
-JavaScript • TypeScript • Python • C • C++ • Java
+JavaScript • TypeScript • Python • C • C++ 
 
 ### 🚀 Frameworks & Libraries
 React.js • Vite • Node.js • Express.js • FastAPI • Tailwind CSS • Bootstrap
